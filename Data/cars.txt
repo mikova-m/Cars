@@ -1,0 +1,4 @@
+Brand, Model, Year, Price, Owner
+BMW,X6,2025,320000,---
+Audi,A6,2015,25000,Osman Dembele
+BYD,Gold7,2022,500000,E. Haaland
